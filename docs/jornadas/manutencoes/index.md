@@ -20,6 +20,10 @@ Organizar necessidades e atividades relacionadas à conservação e ao funcionam
 
 O contexto da casa, a participação dos usuários e a sincronização dos dados seguem [jornadas compartilhadas](../compartilhadas/index.md).
 
+## Validação a partir do uso atual
+
+A planilha usada hoje não tem um controle dedicado a manutenções. Antes de detalhar acompanhamento e conclusão, levantar exemplos de como os moradores registram ocorrências, acompanham a execução e consultam custos ou histórico.
+
 ## Decisões pendentes
 
 - Confirmar informações obrigatórias e opcionais.

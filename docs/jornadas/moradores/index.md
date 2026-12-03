@@ -23,6 +23,10 @@ Manter os usuários associados a uma casa e permitir que o criador conceda acess
 
 As regras de acesso, contexto da casa, sincronização e falhas comuns estão em [jornadas compartilhadas](../compartilhadas/index.md).
 
+## Validação a partir do uso atual
+
+Para o primeiro cenário, priorizar o convite e aceite do segundo morador e a atribuição de responsabilidades a uma ou mais pessoas. A visibilidade de rendas e despesas individuais será definida na [jornada financeira](../financeiro/index.md#decisões-pendentes).
+
 ## Decisões pendentes
 
 - Identificador usado para convidar e localizar a conta da pessoa.

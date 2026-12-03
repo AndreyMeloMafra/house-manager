@@ -33,6 +33,10 @@ A proposta de arquitetura, dados, APIs, segurança, sincronização e testes est
 
 O backlog desta jornada está organizado no [épico Gerenciar casas](../../backlog/epicos/EP-CASA-001-gerenciar-casas.md), com histórias e subtarefas rastreáveis às micro jornadas.
 
+## Validação a partir do uso atual
+
+O primeiro cenário proposto é uma casa compartilhada por dois moradores. A necessidade de exigir endereço completo e complemento nesse cenário ainda precisa ser validada. A ordem de entrega está no [backlog](../../backlog/README.md#próximos-refinamentos).
+
 ## Decisões pendentes
 
 - Definir outras transições de papel permitidas além de Morador infantil para Morador.

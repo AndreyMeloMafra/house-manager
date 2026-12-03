@@ -16,6 +16,9 @@ Campos sujeitos a validação; ainda não foram aprovados como obrigatórios ou 
 - **Nome do item:** descrição do produto ou necessidade; proposta de campo obrigatório.
 - **Quantidade:** quantidade desejada; recomendada quando aplicável.
 - **Unidade:** unidade da quantidade, como unidade, pacote ou quilo; opcional.
+- **Categoria e prioridade:** apoiam a organização da lista.
+- **Recorrente:** indica que o item costuma precisar de reposição.
+- **Valor estimado:** referência de custo antes da compra.
 - **Observação:** detalhes úteis, como marca ou tamanho; opcional.
 
 ## Fluxo de sucesso

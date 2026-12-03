@@ -48,6 +48,14 @@ A ordem inicial prioriza as capacidades que servem de base às demais e, em segu
 
 Esta sequência é uma prioridade inicial de desenvolvimento; poderá ser revista conforme as jornadas forem detalhadas e as necessidades forem validadas.
 
+## Revisão a partir do uso atual
+
+A [revisão das features a partir da planilha do casal](./revisao-features-planilha.md) documenta como a organização funciona hoje, quais fluxos o escopo já cobre e quais ajustes e novas jornadas estão em avaliação.
+
+### Primeiro cenário de entrega proposto
+
+Uma casa com dois moradores que compartilham compras e tarefas da rotina. A primeira entrega deve contemplar o convite, o acompanhamento de itens a comprar e a conclusão de tarefas recorrentes. A [jornada financeira](./jornadas/financeiro/index.md) entra em descoberta em paralelo. A ordem inicial acima descreve as dependências das jornadas existentes. A [priorização no backlog](./backlog/README.md#próximos-refinamentos) orienta a sequência proposta após a revisão.
+
 ## Próximas etapas
 
 Detalhar cada jornada, esclarecendo seus objetivos, participantes, fluxos principais, regras de negócio, dados necessários e situações excepcionais.

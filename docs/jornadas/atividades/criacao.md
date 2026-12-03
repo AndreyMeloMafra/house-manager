@@ -15,9 +15,10 @@ Campos sujeitos a validação; ainda não foram aprovados como obrigatórios ou 
 - **Casa:** casa ativa à qual a atividade será associada.
 - **Título:** resumo da atividade; proposta de campo obrigatório.
 - **Descrição:** instruções ou contexto adicional; opcional.
-- **Responsável:** usuário vinculado a quem a atividade poderá ser atribuída; regra de atribuição a definir.
+- **Responsáveis:** um ou mais moradores vinculados à casa.
+- **Ambiente:** cômodo ou área da casa onde a tarefa é realizada.
 - **Prazo ou data:** quando a atividade deve ser realizada; regra de agendamento a definir.
-- **Recorrência:** indicação de repetição; depende da decisão de suportar atividades recorrentes.
+- **Frequência:** intervalo de repetição, com opção de tarefa eventual.
 
 ## Fluxo de sucesso
 

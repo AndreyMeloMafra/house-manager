@@ -14,6 +14,7 @@ Organizar os itens que precisam ser comprados para uma casa.
 
 - [Adicionar item à lista](./adicionar-item.md)
 - [Consultar lista de compras](./consultar-lista.md)
+- [Editar item e acompanhar seu status](./acompanhar-item.md) (proposta)
 
 ## Regras compartilhadas
 
@@ -23,4 +24,4 @@ O contexto da casa, a participação dos usuários e a sincronização dos dados
 
 - Confirmar campos obrigatórios e opcionais do item.
 - Definir se as listas são permanentes ou organizadas por compras/período.
-- Definir como itens são editados, removidos ou marcados como comprados.
+- Validar remoção, reposição e histórico, incluindo o registro de preços efetivamente pagos.
